@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aditya Kshirsagar</title>
+<meta name="claude:search" content="A one-page resume website for Aditya Kshirsagar, an MCA student. It shows education, skills and languages in a minimal blue design with light and dark themes, a code-character cursor trail and a resume PDF button.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;color-scheme:light;--bg:#f3f5fa;--ink:#111a3a;--blue:#2438d8;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0d1230;--ink:#eef0ff;--blue:#8494ff}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0d1230;--ink:#eef0ff;--blue:#8494ff}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.6 'Bricolage Grotesque',system-ui,sans-serif}
+header{background:#2438d8;color:#fff;padding:14vh 7vw 3rem}
+h1{font-size:clamp(2.6rem,11vw,7rem);line-height:1;letter-spacing:-.03em;margin-bottom:1rem}
+button{font:700 1rem inherit;font-family:inherit;background:#ffc43d;color:#111a3a;border:0;border-radius:2rem;padding:.8rem 1.5rem;margin-top:1.5rem;cursor:pointer}
+main,footer{padding:1rem 7vw;max-width:60rem}
+section{padding:2rem 0}
+h2{color:var(--blue);font-size:1.4rem;margin-bottom:.8rem}
+ul{padding-left:1.2rem}li{margin-bottom:.5rem}
+footer{max-width:none;background:#ffc43d;color:#111a3a;padding-block:3rem;overflow-wrap:anywhere}
+footer h2,footer a{color:#111a3a}
+body{line-height:1.75}main{padding-block:2rem;margin:auto}section{padding:3rem 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}section:last-child{border:0}h2{margin-bottom:1.4rem}li{margin-bottom:1.1rem}header{position:relative;padding-bottom:4.5rem}
+#theme{position:absolute;top:1rem;right:1.25rem;margin:0;width:3rem;height:3rem;padding:0;background:#ffffff26;color:#fff;font-size:1.4rem}
+@media screen and (prefers-reduced-motion:no-preference){main section,footer>*{transition:opacity .7s ease,transform .7s ease}.off{opacity:0;transform:translateY(18px)}details[open] div{animation:open .35s ease}@keyframes open{from{opacity:0;transform:translateY(-6px)}}}
+#bar{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:3px;width:100%;background:#ffc43d;transform-origin:left;transform:scaleX(0);z-index:30}
+.facts{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}.facts span{border:1px solid #ffffff55;border-radius:2rem;padding:.2rem .9rem;font-size:.9rem}
+summary,button,footer a{-webkit-tap-highlight-color:transparent;transition:transform .15s,opacity .15s}summary:active,button:active,footer a:active{transform:scale(.97);opacity:.75}summary:hover{color:var(--blue)}summary:focus-visible,footer a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+#top{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));width:3rem;height:3rem;padding:0;z-index:25;box-shadow:0 4px 14px #0004}#top[hidden]{display:none}
+@media print{#bar,#top,.facts{display:none!important}#trail{display:none!important}:root{--bg:#fff;--ink:#000;--blue:#2438d8;color-scheme:light}body{font-size:10pt}header{background:none;color:#000;padding:0}h1{font-size:24pt}button{display:none}main,footer{padding:0;background:none}section{padding:6pt 0}h2{font-size:12pt;margin:0}li{margin:0}}
+ul{list-style:none;padding:0}
+summary{cursor:pointer;list-style:none;font-weight:700}summary::-webkit-details-marker{display:none}summary::after{content:"▾";display:inline-block;margin-left:.5rem;color:var(--blue);transition:transform .2s}details[open] summary::after{transform:rotate(180deg)}details div{padding-top:.3rem}details i{display:none}
+
+:root,:root[data-theme="dark"]{color-scheme:dark;--bg:#0a0f0b;--ink:#d6f5dc;--blue:#39ff7a}
+:root[data-theme="light"]{color-scheme:light;--bg:#f2f7f2;--ink:#102416;--blue:#0b7a34}
+body{font-family:ui-monospace,'JetBrains Mono',Menlo,Consolas,monospace}
+header{background:var(--bg);color:var(--blue);border-bottom:1px solid var(--blue)}
+header p{color:var(--ink)}h1::after{content:"_";animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+h1{font-size:clamp(2.2rem,9vw,5.5rem)}h2::before{content:"$ "}
+button{background:var(--blue);color:var(--bg);border-radius:4px}
+#theme{background:transparent;color:var(--blue)}#bar{background:var(--blue)}
+@media(prefers-reduced-motion:reduce){h1::after{animation:none}}
+@media print{h1::after,h2::before{content:none}}
+</style></head><body>
+<header><button id="theme" type="button"></button><h1>Aditya Kshirsagar</h1><p>MCA student · GCEK</p><button id="pdf">Print or save resume</button><p id="msg" role="status"></p></header>
+<main>
+<section><h2>About</h2><p>MCA student with a BCA, seeking an internship or entry-level role where I can apply Python, Linux and GitHub and keep learning.</p></section>
+<section><h2>Education</h2><ul><li><details><summary>MCA - Pursuing</summary><div><i>: </i>GCEK</div></details></li><li><details><summary>BCA</summary><div><i>: </i>City Premier College</div></details></li><li><b>HSC - 81%</b></li><li><b>SSC - 85.2%</b></li></ul></section>
+<section><h2>Skills</h2><ul><li>Python</li><li>Linux</li><li>GitHub</li></ul></section>
+<section><h2>Languages</h2><ul><li>Hindi, English, Marathi</li></ul></section>
+</main>
+<script>
+addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+const c=document.createElement('canvas'),x=c.getContext('2d');c.id='trail';c.setAttribute('aria-hidden','true');c.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20';document.body.append(c);
+let pts=[],running=false;
+const size=()=>{c.width=c.clientWidth;c.height=c.clientHeight};size();addEventListener('resize',size);
+const draw=()=>{const now=performance.now();pts=pts.filter(p=>now-p.t<900);x.clearRect(0,0,c.width,c.height);
+
+sparks=sparks.filter(s=>now-s.t<900);
+for(const s of sparks){const k=(now-s.t)/900,r=s.r*(1-k)*(.65+.35*Math.sin(now/60+s.r*9)),X=s.x,Y=s.y+k*14;x.fillStyle=s.c;x.globalAlpha=1-k;x.font='700 '+Math.round(9+s.r)+'px monospace';x.fillText(s.g,X,Y)}x.globalAlpha=1;
+if(pts.length||sparks.length)requestAnimationFrame(draw);else running=false};
+let sparks=[],last=null;
+const add=(px,py,start)=>{const t=performance.now();if(!start&&last&&Math.hypot(px-last.x,py-last.y)<45)return;
+sparks.push({x:px,y:py,r:5,t,g:['0','1','>','_','{}',';'][Math.random()*6|0],c:getComputedStyle(document.documentElement).getPropertyValue('--blue')});
+last={x:px,y:py};if(!running){running=true;requestAnimationFrame(draw)}};
+addEventListener('pointermove',e=>{if(e.pointerType!=='touch')add(e.clientX,e.clientY)},{passive:true});
+const touch=e=>add(e.touches[0].clientX,e.touches[0].clientY,e.type==='touchstart');
+addEventListener('touchstart',touch,{passive:true});addEventListener('touchmove',touch,{passive:true});
+}
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)),{threshold:.08});document.querySelectorAll('main section,footer>*').forEach(x=>io.observe(x))}
+const root=document.documentElement,tb=document.getElementById('theme');
+const isDark=()=>root.dataset.theme!=='light';
+const paint=()=>{tb.textContent=isDark()?'☀️':'🌙';tb.setAttribute('aria-label',isDark()?'Switch to light theme':'Switch to dark theme')};
+try{const t=localStorage.getItem('term-theme');if(t)root.dataset.theme=t}catch(e){}
+paint();
+tb.onclick=()=>{root.dataset.theme=isDark()?'light':'dark';try{localStorage.setItem('term-theme',root.dataset.theme)}catch(e){}paint()};
+
+</script>
+<div id="bar" aria-hidden="true"></div><button id="top" type="button" aria-label="Back to top" hidden>↑</button>
+<script>
+{const bar=document.getElementById('bar'),up=document.getElementById('top');
+const onScroll=()=>{const max=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(max>0?Math.min(1,scrollY/max):0)+')';up.hidden=scrollY<400};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+up.onclick=()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+addEventListener('click',e=>{if(e.target.closest('button,summary,a'))try{navigator.vibrate?.(12)}catch(err){}});}
+</script>
+<script>
+(async()=>{
+const b=document.getElementById('pdf'),m=document.getElementById('msg'),file='Aditya-Kshirsagar-Resume.pdf';
+const blob=new Blob([Uint8Array.from(atob('JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOCAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCA3IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgNyAwIFIgL1R5cGUgL0NhdGFsb2cKPj4KZW5kb2JqCjYgMCBvYmoKPDwKL0F1dGhvciAoXChhbm9ueW1vdXNcKSkgL0NyZWF0aW9uRGF0ZSAoRDoyMDI2MTIxMzAyMjMyMSswMCcwMCcpIC9DcmVhdG9yIChcKHVuc3BlY2lmaWVkXCkpIC9LZXl3b3JkcyAoKSAvTW9kRGF0ZSAoRDoyMDI2MTIxMzAyMjMyMSswMCcwMCcpIC9Qcm9kdWNlciAoUmVwb3J0TGFiIFBERiBMaWJyYXJ5IC0gXChvcGVuc291cmNlXCkpIAogIC9TdWJqZWN0IChcKHVuc3BlY2lmaWVkXCkpIC9UaXRsZSAoQWRpdHlhIEtzaGlyc2FnYXIgLSBSZXN1bWUpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAovQ291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDY2Ngo+PgpzdHJlYW0KR2F1MSs/WjJEZidaSnUkLkYtLDRDZT9rV0puI2kuQVY7RS9aVG9vKk9ZcEo3OGs7RkU9aGFoU1o/QShKNEVYTVNLRmcnKUdMKmhPOmchUmdjMkUpJCRrZzVRNVg/OU5ZRm1lWU9jMGt0U2FSVHFDVCModDVCaG5wWTBeUD4iW1hlMiNSM1craDcjQSI5ak1XQ1BkP0JOVVgmcSNBP05saD08bCwwPGtAVSY3KjAnUFVOZFZNQFBAQCNEaW9FN25ubmo2VzM7T3FsRitLL1pgb0wxTHBJMXQoWTg6X3FxcXFLYjRjSEtvaSldbCQsVkRuKzc+YCpDYGh0aVA5PzdOQW9KWF84Yj1HY1pOW1VfWk5ccCtwJSM6VDlZc1FQSHAhMDljM2BmUCNuJmNRIjNNKmouM0ZTMTsuRmRNPyQ5Pk4uUlQpRW4rRW9KbmorIUhVXWpecGFnLCNbQzVHQGNdczZAX2ptbDoyLWw5RzQzZzZDLktSOkJpPnFZXlhERHRTKC4hY2AyVUFnaSRWR0c8VTZXRlRdMEFCUVFPRS0xX1ZJY0dVYDBfUVw0JDo1cV84VnU2LS4wdUYmWlI0QVNZVFxTLnBDKU5DPlJMb1k1RzkkXTctPTBbT3RYaGNFMio1bVY5NGRjanJTbUI5JEBpbkZeYD9LKTJMcUk0c1xlYVYrUnNjZkloPU1yOzZKYCc0YjAqdXU/QF4oKkhVMmImSTEqSicjaiNfdClpS1hEdURjWG86c2BvR11CVWs3NUgpLC9mUFwhMTdzJzdPcmJvYjk7M2guNElkRDs9Wy9OUDRaSWMzal9hSDhdc1E1Pj9JNGgsOF09SDooXCs8PV9BTWJMSiouaUA2Ry4uVDpbcGQubiFmaG1wSH4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUyNCAwMDAwMCBuIAowMDAwMDAwNTkyIDAwMDAwIG4gCjAwMDAwMDA4ODUgMDAwMDAgbiAKMDAwMDAwMDk0NCAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzxlZWVhMGI0MTIzM2UzZjYxOWM3MjZiMDVjM2MxMjQ1Yj48ZWVlYTBiNDEyMzNlM2Y2MTljNzI2YjA1YzNjMTI0NWI+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4cmVmCjE3MDAKJSVFT0YK'),c=>c.charCodeAt(0))],{type:'application/pdf'});
+b.textContent='Download resume (PDF)';
+b.onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=file;document.body.append(a);a.click();a.remove()};
+if(!window.claude?.use)return;
+b.hidden=true;
+const dl=await window.claude.use('downloads');
+if(!dl)return;
+b.hidden=false;
+b.onclick=async()=>{try{await dl.save({filename:file,data:blob});m.textContent='Resume saved.'}catch(e){m.textContent=e.code==='declined'?'':'Could not save the PDF. Please try again in a browser.'}};
+})();
+</script>
+</body></html>
